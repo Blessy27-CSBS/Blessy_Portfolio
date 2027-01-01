@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import { FloatingBlobs } from '@/components/interactive/FloatingBlobs';
-import { CustomCursor } from '@/components/interactive/CustomCursor';
 import { Navbar } from '@/components/sections/Navbar';
 import { Hero } from '@/components/sections/Hero';
 import { About } from '@/components/sections/About';
@@ -38,9 +37,6 @@ export default function Home() {
     <main className="relative min-h-screen bg-[#FAFAF8] text-[#0F172A] overflow-x-hidden w-full">
       {/* Background Interactive Particle Network Canvas & CSS Blobs */}
       <FloatingBlobs />
-
-      {/* Micro-Interaction Trailing Mouse Cursor */}
-      <CustomCursor />
 
       {/* Full-Width Navbar */}
       <Navbar

@@ -72,7 +72,7 @@ export const PORTFOLIO_DATA = {
     availability: "Available for AI, Data Science & Software Engineering Roles",
   },
   stats: [
-    { label: "GitHub Repositories", value: 40, suffix: "+", icon: "Github", description: "Public repositories across AI, ML, Web & Apps" },
+    { label: "GitHub Repositories", value: 20, suffix: "+", icon: "Github", description: "Public repositories across AI, ML, Web & Apps" },
     { label: "ML & AI Pipelines", value: 12, suffix: "+", icon: "Brain", description: "Predictive analytics, RAG & multi-agent systems" },
     { label: "PostgreSQL Tables", value: 11, suffix: "+", icon: "Database", description: "Engineered triggers & production supply chain schemas" },
     { label: "Tech Internships", value: 3, suffix: "", icon: "Briefcase", description: "Zoho Corp, NCSP India & Codec Tech" }
@@ -94,7 +94,7 @@ export const PORTFOLIO_DATA = {
     achievements: [
       "Top performing student in CSBS department",
       "Completed Software Engineering Internships at Zoho Corporation & NCSP India",
-      "Authored 40+ open-source repositories on GitHub including AR debuggers & AI agents"
+      "Authored 10+ open-source repositories on GitHub including AR debuggers & AI agents"
     ]
   } as Education,
   experiences: [
@@ -354,10 +354,10 @@ export const PORTFOLIO_DATA = {
   github: {
     username: "Blessy27-CSBS",
     profileUrl: "https://github.com/Blessy27-CSBS",
-    publicRepos: 40,
-    followers: 5,
+    publicRepos: 20,
+    followers: 3,
     stars: 12,
-    contributionsThisYear: 100,
+    contributionsThisYear: 20,
     topLanguages: ["Python", "TypeScript", "JavaScript", "SQL / PostgreSQL", "Deluge", "HTML/CSS"],
     pinnedRepos: [
       {

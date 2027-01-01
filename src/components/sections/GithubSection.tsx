@@ -28,7 +28,7 @@ export const GithubSection: React.FC = () => {
             <div className="w-10 h-10 rounded-xl bg-[#F0F0EC] border border-[#E2E8F0] text-[#65A30D] flex items-center justify-center mx-auto mb-3 shadow-elevated-sm">
               <Github className="w-5 h-5" />
             </div>
-            <div className="font-display text-4xl font-normal text-[#0F172A] mb-1">{gh.publicRepos}</div>
+            <div className="font-display text-4xl font-normal text-[#0F172A] mb-1">{gh.publicRepos}+</div>
             <div className="text-[11px] font-mono font-bold text-[#475569] uppercase tracking-[0.18em]">Public Repositories</div>
           </GlassCard>
 
@@ -36,7 +36,7 @@ export const GithubSection: React.FC = () => {
             <div className="w-10 h-10 rounded-xl bg-[#F0F0EC] border border-[#E2E8F0] text-[#65A30D] flex items-center justify-center mx-auto mb-3 shadow-elevated-sm">
               <Flame className="w-5 h-5" />
             </div>
-            <div className="font-display text-4xl font-normal text-[#0F172A] mb-1">100+</div>
+            <div className="font-display text-4xl font-normal text-[#0F172A] mb-1">{gh.contributionsThisYear}+</div>
             <div className="text-[11px] font-mono font-bold text-[#475569] uppercase tracking-[0.18em]">Contributions This Year</div>
           </GlassCard>
 

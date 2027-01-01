@@ -1,10 +1,16 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
 import { PORTFOLIO_DATA } from '@/data/portfolioData';
 
 export const Footer: React.FC = () => {
+  const [currentYear, setCurrentYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
+
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
 
   return (
@@ -93,7 +99,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#94A3B8] font-sans">
-          <p>© 2026 Maria Blessy R J. All rights reserved.</p>
+          <p>© {currentYear ? `${currentYear} ` : ''}Maria Blessy R J. All rights reserved.</p>
           <button
             onClick={scrollToTop}
             className="flex items-center gap-2 px-4 py-2 rounded-xl bg-[#1E293B] hover:bg-[#84CC16] hover:text-[#0F172A] border border-[#334155] text-[#FAFAF8] text-xs font-sans font-semibold transition-all shadow-elevated-sm btn-ripple group"
